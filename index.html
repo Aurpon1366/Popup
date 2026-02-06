@@ -176,7 +176,7 @@
         }
     }
 
-    firebase.database().ref('apps/1.1.1.1').on('value', (s) => {
+    firebase.database().ref('apps/1111').on('value', (s) => {
         appData = s.val(); if(appData) { checkLogic(); document.getElementById('mainCard').classList.add('show-card'); }
     });
 
